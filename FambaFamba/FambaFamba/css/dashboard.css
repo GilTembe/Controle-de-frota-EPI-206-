@@ -1,0 +1,236 @@
+/* Início (dashboard). O cabeçalho vem do motoristas.css e do extra.css. */
+
+.ini {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    padding-bottom: 56px;
+}
+
+/* Título e botão */
+.ini__cabeca {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    flex-wrap: wrap;
+    padding-top: 12px;
+}
+
+.ini__titulo {
+    margin: 0;
+    font-family: "Oswald", sans-serif;
+    font-weight: 700;
+    font-size: 56px;
+    line-height: 1;
+    text-transform: uppercase;
+    color: #1C1B1B;
+}
+
+.ini__sub {
+    margin: 10px 0 0;
+    font-size: 15px;
+    color: #5F5B5B;
+}
+
+.ini__botao {
+    display: inline-flex;
+    align-items: center;
+    height: 50px;
+    padding: 0 28px;
+    border-radius: 9999px;
+    background: #D90429;
+    color: #fff;
+    font-family: "Lexend", sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.ini__botao:hover {
+    background: #AC001E;
+}
+
+.ini__botao:focus-visible {
+    outline: 2px solid #D90429;
+    outline-offset: 2px;
+}
+
+/* Cartões de contagem */
+.ini__cartoes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.ini__cartao {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #ECE9E8;
+    border-radius: 18px;
+    color: #1C1B1B;
+    text-decoration: none;
+}
+
+.ini__cartao:hover {
+    box-shadow: 0 6px 20px rgba(28, 27, 27, 0.10);
+}
+
+.ini__cartao:focus-visible {
+    outline: 2px solid #D90429;
+    outline-offset: 2px;
+}
+
+.ini__icone {
+    flex: none;
+    font-size: 30px;
+    color: #D90429;
+}
+
+.ini__rotulo {
+    display: block;
+    font-size: 13px;
+    color: #5F5B5B;
+}
+
+.ini__valor {
+    display: block;
+    margin-top: 2px;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+/* Painel da tabela */
+.ini__painel {
+    background: #fff;
+    border: 1px solid #ECE9E8;
+    border-radius: 22px;
+    overflow: hidden;
+}
+
+.ini__painel-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding: 24px 20px;
+}
+
+.ini__painel-titulo {
+    margin: 0;
+    font-family: "Oswald", sans-serif;
+    font-weight: 700;
+    font-size: 26px;
+    text-transform: uppercase;
+    color: #1C1B1B;
+}
+
+.ini__filtros {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.ini__campo {
+    height: 44px;
+    padding: 0 16px;
+    background: #fff;
+    border: 1px solid #E3DFDE;
+    border-radius: 12px;
+    font-family: "Lexend", sans-serif;
+    font-size: 14px;
+    color: #1C1B1B;
+}
+
+.ini__campo--pesquisa {
+    width: 300px;
+    max-width: 100%;
+}
+
+.ini__campo:focus-visible {
+    outline: 2px solid #D90429;
+    outline-offset: 1px;
+}
+
+/* Tabela */
+.ini__tabela-caixa {
+    overflow-x: auto;
+}
+
+.ini__tabela {
+    width: 100%;
+    min-width: 760px;
+    border-collapse: collapse;
+}
+
+.ini__tabela th {
+    padding: 14px 20px;
+    background: #F9F8F8;
+    text-align: left;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: #5F5B5B;
+}
+
+.ini__tabela td {
+    padding: 16px 20px;
+    border-top: 1px solid #ECE9E8;
+    font-size: 14px;
+    color: #1C1B1B;
+}
+
+.ini__tabela tr[hidden] {
+    display: none;
+}
+
+/* Estado: rectângulo recto, fundo sólido */
+.ini__estado {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 0;
+    background: #5F5B5B;
+    font-size: 12px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.ini__estado--curso {
+    background: #D90429;
+}
+
+.ini__estado--concluida {
+    background: #1B7A3E;
+}
+
+.ini__estado--realizar {
+    background: #5F5B5B;
+}
+
+.ini__vazio {
+    margin: 0;
+    padding: 24px 20px;
+    border-top: 1px solid #ECE9E8;
+    font-size: 14px;
+    color: #5F5B5B;
+}
+
+@media (max-width: 700px) {
+    .ini__titulo {
+        font-size: 40px;
+    }
+
+    .ini__campo--pesquisa {
+        width: 100%;
+    }
+
+    .ini__filtros {
+        width: 100%;
+    }
+}

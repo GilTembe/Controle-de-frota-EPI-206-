@@ -1,0 +1,34 @@
+FAMBA FAMBA - PHP (MVC) + mysqli + sessões
+
+1. Copie a pasta FambaFamba para o htdocs (XAMPP) ou www (WAMP).
+2. No phpMyAdmin, importe banco/fambafamba.sql
+   (se já tinha a base antiga com dados, importe antes banco/atualizar-permissoes.sql)
+3. Se precisar, altere o utilizador/palavra-passe/porta da base de dados em config/conexao.php
+4. Abra: http://localhost/FambaFamba/
+5. Entre com   utilizador: fchongo   palavra-passe: 12345678
+   (o sistema pede para criar uma nova palavra-passe no primeiro acesso)
+
+Pastas
+  config/      ligação à base de dados, funções de ajuda e menus
+  model/       classes (modelX.php)
+  controller/  funções com mysqli (controllerX.php), sessão e login
+  html/        as telas
+  html/motorista/  a área do perfil Motorista
+  js/          formularios.js (editar/novo), botoes.js, sessao.js (bloqueia o "voltar")
+
+Segurança
+  - Sem login nenhuma página abre: vai sempre para login.php.
+  - Abrir login.php termina a sessão que estivesse aberta. Por isso "voltar"/"avançar"
+    nunca entram no sistema sem novo login. As páginas não ficam guardadas no browser.
+  - A sessão acaba quando o browser fecha.
+  - Quem tem a palavra-passe padrão só vê o primeiro-acesso.php.
+
+Perfis e permissões (menu Perfis)
+  Três perfis: Administrador geral, Administrador e Motorista.
+  Cada perfil tem uma tabela de checkboxes (Ver / Criar / Editar / Remover por módulo).
+  As alterações aplicam-se logo, sem novo login.
+  - Veículos: "Remover" = activar/desactivar. Manutenções: "Remover" = cancelar,
+    "Editar" = editar e efectuar. Viagens: "Editar" inclui concluir.
+  - O Administrador geral nunca perde o acesso à página Perfis.
+  - Só o Administrador geral cria, edita ou remove utilizadores com o perfil Administrador geral.
+  - O Motorista só usa a sua área: as suas viagens e os seus abastecimentos.
